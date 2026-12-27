@@ -1,3 +1,11 @@
+## [3.0.0] = 2026-12-26
+* [BREAKING] Use `material_ui` instead of the Material library built into Flutter. Apps must use the `MaterialApp` from `material_ui`
+* [BREAKING] Require Flutter 3.44 / Dart 3.12
+* Update `flex_color_picker` to ^4.0.0, which also uses `material_ui`
+
+## [2.9.0]
+* Update `file_picker` to ^13
+
 ## [2.8.0] = 2026-08-02
 * Update embedded Summernote Lite from 0.8.18 to 0.9.1
 * Update embedded jQuery from 3.5.1 to 3.7.1
